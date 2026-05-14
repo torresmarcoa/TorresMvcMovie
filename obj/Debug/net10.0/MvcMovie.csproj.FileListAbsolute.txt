@@ -364,3 +364,4 @@ d:\BYU-I\spring 2026\dotnet\MvcMovie\bin\Debug\net10.0\runtimes\win-x64\native\e
 d:\BYU-I\spring 2026\dotnet\MvcMovie\bin\Debug\net10.0\runtimes\win-x86\native\e_sqlite3.dll
 d:\BYU-I\spring 2026\dotnet\MvcMovie\obj\Debug\net10.0\MvcMovie.csproj.AssemblyReference.cache
 d:\BYU-I\spring 2026\dotnet\MvcMovie\obj\Debug\net10.0\MvcMovie.csproj.Up2Date
+d:\BYU-I\spring 2026\dotnet\MvcMovie\obj\Debug\net10.0\MvcMovie.sourcelink.json

@@ -13,13 +13,13 @@
     <p>
 
         <select asp-for="MovieGenre" asp-items="Model.Genres" onchange="this.form.submit()">
-            <option value="">All</option>
+            <option style="padding-left: 15px;" value="">All</option>
         </select>
-        <label class="me-1">Year (or newer):</label>
+        <label style="margin: 0 0 0 15px;">Year (or newer):</label>
         <select asp-for="Year" asp-items="Model.Years" onchange="this.form.submit()">
-            <option value="">All</option>
+            <option style="padding: 15px;" value="">All</option>
         </select>
-        <label>Title: <input type="text" asp-for="SearchString" /></label>
+        <label style="padding: 15px;">Title: <input type="text" asp-for="SearchString" /></label>
         <input type="submit" value="Filter" />
     </p>
 </form>
@@ -27,44 +27,44 @@
 <table class="table">
     <thead>
         <tr>
-            <th>
+            <th style="padding: 15px;">
                 @Html.DisplayNameFor(model => model.Movies![0].Title)
             </th>
-            <th>
+            <th style="padding: 15px;">
                 @Html.DisplayNameFor(model => model.Movies![0].ReleaseDate)
             </th>
-            <th>
+            <th style="padding: 15px;">
                 @Html.DisplayNameFor(model => model.Movies![0].Genre)
             </th>
-            <th>
+            <th style="padding: 15px;">
                 @Html.DisplayNameFor(model => model.Movies![0].Price)
             </th>
-            <th>
+            <th style="padding: 15px;">
                 @Html.DisplayNameFor(model => model.Movies![0].Rating)
             </th>
-            <th></th>
+            <th style="padding: 15px;"></th>
         </tr>
     </thead>
     <tbody>
         @foreach (var item in Model.Movies!)
         {
             <tr>
-                <td>
+                <td style="padding: 15px;">
                     @Html.DisplayFor(modelItem => item.Title)
                 </td>
-                <td>
+                <td style="padding: 15px;">
                     @Html.DisplayFor(modelItem => item.ReleaseDate)
                 </td>
-                <td>
+                <td style="padding: 15px;">
                     @Html.DisplayFor(modelItem => item.Genre)
                 </td>
-                <td>
+                <td style="padding: 15px;">
                     @Html.DisplayFor(modelItem => item.Price)
                 </td>
-                <td>
+                <td style="padding: 15px;">
                     @Html.DisplayFor(modelItem => item.Rating)
                 </td>
-                <td>
+                <td style="padding: 15px;">
                     <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
                     <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
                     <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
