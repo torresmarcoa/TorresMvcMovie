@@ -51,6 +51,30 @@ public static class SeedData
                     Genre = "Western",
                     Rating = "PG",
                     Price = 3.99M
+                },
+                new Movie
+                {
+                    Title = "Interstellar",
+                    ReleaseDate = DateTime.Parse("2014-11-7"),
+                    Genre = "Science Fiction",
+                    Rating = "PG-13",
+                    Price = 12.99M
+                },
+                new Movie
+                {
+                    Title = "The Iron Giant",
+                    ReleaseDate = DateTime.Parse("1999-8-6"),
+                    Genre = "Animation",
+                    Rating = "PG",
+                    Price = 9.99M
+                },
+                new Movie
+                {
+                    Title = "Alien the eight passenger",
+                    ReleaseDate = DateTime.Parse("1979-5-25"),
+                    Genre = "Science Fiction",
+                    Rating = "R",
+                    Price = 10.99M,
                 }
             );
             context.SaveChanges();
